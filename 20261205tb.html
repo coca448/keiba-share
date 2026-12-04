@@ -709,7 +709,7 @@ function ovTabsRender(){
     var ccOn=crsConstMode>=1;
     html+='<button onclick="crsConstToggle();" style="margin-right:4px;padding:2px 10px;border-radius:12px;border:1px solid '+(ccOn?'#1a1a18':'#cfccc2')+';background:'+(ccOn?'#1a1a18':'#fff')+';color:'+(ccOn?'#fff':'#5f5e5a')+';font-size:12px;cursor:pointer;" title="コース恒常セル(2021〜51万走・前後期一致|z|≥2.5のみ)。青=恒常不利、金=全体地図より救済">コース定数</button>';
     if(ccOn){
-      html+='<span style="font-size:10px;color:#5f5e5a;margin-right:6px;">コース定数(このコースの恒常セル・単勝O/E全体比): <span style="color:#465096">青=恒常不利(×0.2〜0.8=そこからは勝てない席・単勝頭から割引)</span>・<span style="color:#b07a12">金=全体地図より救済(×1.1〜1.7・消しすぎ防止用でROIは非正)</span> ※2021〜51万走・障害除外・前後期一致のみ。日替わりTBと独立の地盤</span>';
+      html+='<span style="font-size:10px;color:#5f5e5a;margin-right:6px;">コース定数(このコースの恒常セル・単勝O/E全体比): <span style="color:#465096">青=恒常不利(×0.2〜0.8=そこからは勝てない席・単勝頭から割引)</span>・<span style="color:#b07a12">金=全体地図より救済(×1.1〜1.7・消しすぎ防止用でROIは非正)</span> ※2016〜51万走・障害除外・前後期一致のみ。日替わりTBと独立の地盤。<b>横の統計は実測4角の併走内位置(単独走=内扱い)でラチからの距離ではない</b>→盤面転写は内71%/中・外は低(交通状態の地図として読む。青×内の消しが実用・中外の金は「そういう勝ち席があるコース」の注記)</span>';
     }
   }
   if(cornerTab===5){
